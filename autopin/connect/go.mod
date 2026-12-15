@@ -3,9 +3,9 @@ module go.f0o.dev/version-intercept/autopin/connect
 go 1.26.0
 
 require (
-	connectrpc.com/connect/v2 v2.0.2
+	connectrpc.com/connect/v2 v2.2.0
 	go.f0o.dev/version-intercept v0.0.0
-	google.golang.org/protobuf v1.36.11
+	google.golang.org/protobuf v1.36.12
 )
 
 replace go.f0o.dev/version-intercept => ../../
